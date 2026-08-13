@@ -1,0 +1,45 @@
+name: sync_with_me
+description: "SyncWithMe - Your music. Your friends. Together. A production-ready synchronized music player with social features."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # State Management & DI
+  provider: ^6.1.2
+
+  # Supabase & Auth
+  supabase_flutter: ^2.8.0
+
+  # Local Storage & Database
+  shared_preferences: ^2.3.2
+  crypto: ^3.0.3
+
+  # Audio Playback & Media Metadata
+  just_audio: ^0.9.40
+  audio_service: ^0.18.15
+  permission_handler: ^11.3.1
+
+  # UI & Design
+  google_fonts: ^6.2.1
+  flutter_svg: ^2.0.10+1
+  cached_network_image: ^3.4.1
+  intl: ^0.19.0
+  flutter_spinkit: ^5.2.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/icons/
+    - assets/samples/
